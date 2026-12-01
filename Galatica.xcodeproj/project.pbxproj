@@ -1,0 +1,45 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		7AFA1EBA5C5D59FC0B59A1F5 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/App/main.swift"; sourceTree = SOURCE_ROOT; };
+		3B1301C905B5832156B33FE6 = { isa = PBXBuildFile; fileRef = 7AFA1EBA5C5D59FC0B59A1F5; };
+		5A5020917AE03F6B480E0444 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Core/GameRules.swift"; sourceTree = SOURCE_ROOT; };
+		47C461AD2436BB97034A3955 = { isa = PBXBuildFile; fileRef = 5A5020917AE03F6B480E0444; };
+		DED5B8F6400FA9E94E8795CD = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/Audio.swift"; sourceTree = SOURCE_ROOT; };
+		DC7A4BD27D83F6A7DFF3FD32 = { isa = PBXBuildFile; fileRef = DED5B8F6400FA9E94E8795CD; };
+		9E5C98CD56AD3BFD51CB9D45 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/Combat.swift"; sourceTree = SOURCE_ROOT; };
+		68C967C9473558F1C5F96795 = { isa = PBXBuildFile; fileRef = 9E5C98CD56AD3BFD51CB9D45; };
+		4A7139E89F01C27E20BA1952 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/DebugTools.swift"; sourceTree = SOURCE_ROOT; };
+		7A58E56F3624D61EAEDE8132 = { isa = PBXBuildFile; fileRef = 4A7139E89F01C27E20BA1952; };
+		6B801128A84DFFA1802322B5 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/Entities.swift"; sourceTree = SOURCE_ROOT; };
+		9F383E7F7EF3599F5CDED24A = { isa = PBXBuildFile; fileRef = 6B801128A84DFFA1802322B5; };
+		439C04CF0A9C3FE714B3F47D = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/GameScene.swift"; sourceTree = SOURCE_ROOT; };
+		95CD1A8A5F6C0B971B19CE49 = { isa = PBXBuildFile; fileRef = 439C04CF0A9C3FE714B3F47D; };
+		29443AD66B533C8465C979D4 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/Interface.swift"; sourceTree = SOURCE_ROOT; };
+		6B2F86747EF1E64C93B0FFDD = { isa = PBXBuildFile; fileRef = 29443AD66B533C8465C979D4; };
+		DF675E0982E75D755D9AF881 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/PixelArt.swift"; sourceTree = SOURCE_ROOT; };
+		C9EBDDAC64F270C07DCCE3CC = { isa = PBXBuildFile; fileRef = DF675E0982E75D755D9AF881; };
+		9BA1366346A02B1A13EB457B = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Galatica/Game/StageDirector.swift"; sourceTree = SOURCE_ROOT; };
+		76313640B772420AAA34C016 = { isa = PBXBuildFile; fileRef = 9BA1366346A02B1A13EB457B; };
+		7D1043473D55BFA90E8530D3 = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Galatica.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0112DAE3F84CB4DF5179BE01 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Galatica/App/Info.plist; sourceTree = SOURCE_ROOT; };
+		F78A71AF8BBF8CC2F6F31354 = { isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
+		FBDC4F23F93125BBEEAE800C = { isa = PBXGroup; children = (7D1043473D55BFA90E8530D3,); name = Products; sourceTree = "<group>"; };
+		B28B7AF69320201D1CF206EB = { isa = PBXGroup; children = (7AFA1EBA5C5D59FC0B59A1F5,5A5020917AE03F6B480E0444,DED5B8F6400FA9E94E8795CD,9E5C98CD56AD3BFD51CB9D45,4A7139E89F01C27E20BA1952,6B801128A84DFFA1802322B5,439C04CF0A9C3FE714B3F47D,29443AD66B533C8465C979D4,DF675E0982E75D755D9AF881,9BA1366346A02B1A13EB457B,0112DAE3F84CB4DF5179BE01,F78A71AF8BBF8CC2F6F31354,FBDC4F23F93125BBEEAE800C,); sourceTree = "<group>"; };
+		BCE16DD0260827ECF338C787 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (3B1301C905B5832156B33FE6,47C461AD2436BB97034A3955,DC7A4BD27D83F6A7DFF3FD32,68C967C9473558F1C5F96795,7A58E56F3624D61EAEDE8132,9F383E7F7EF3599F5CDED24A,95CD1A8A5F6C0B971B19CE49,6B2F86747EF1E64C93B0FFDD,C9EBDDAC64F270C07DCCE3CC,76313640B772420AAA34C016,); runOnlyForDeploymentPostprocessing = 0; };
+		7561BFB015D8F536760CB671 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		0189424A5A60FED329FA868E = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		AB52CB08E0FDF02BF6C67C33 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 12.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; ARCHS = x86_64; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
+		59E1BEE911F66DA37FEBACDC = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Galatica; PRODUCT_BUNDLE_IDENTIFIER = dev.pedro.Galatica; INFOPLIST_FILE = Galatica/App/Info.plist; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "-"; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = NO; COMBINE_HIDPI_IMAGES = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; }; name = Debug; };
+		5283471FF90C511CFE244FFF = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 12.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; ARCHS = x86_64; SWIFT_OPTIMIZATION_LEVEL = "-O"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; }; name = Release; };
+		F4C425279CD5DDD18FD6DC6D = { isa = XCBuildConfiguration; buildSettings = { PRODUCT_NAME = Galatica; PRODUCT_BUNDLE_IDENTIFIER = dev.pedro.Galatica; INFOPLIST_FILE = Galatica/App/Info.plist; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "-"; ENABLE_HARDENED_RUNTIME = YES; GENERATE_INFOPLIST_FILE = NO; COMBINE_HIDPI_IMAGES = YES; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; }; name = Release; };
+		862894B703A6DEDF96A9DD6C = { isa = XCConfigurationList; buildConfigurations = (AB52CB08E0FDF02BF6C67C33,5283471FF90C511CFE244FFF,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C57128001CE614BF8549D6BB = { isa = XCConfigurationList; buildConfigurations = (59E1BEE911F66DA37FEBACDC,F4C425279CD5DDD18FD6DC6D,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		0E8A3AD980EC179856012B7E = { isa = PBXNativeTarget; buildConfigurationList = C57128001CE614BF8549D6BB; buildPhases = (BCE16DD0260827ECF338C787,7561BFB015D8F536760CB671,0189424A5A60FED329FA868E,); buildRules = (); dependencies = (); name = Galatica; productName = Galatica; productReference = 7D1043473D55BFA90E8530D3; productType = "com.apple.product-type.application"; };
+		98F54143AB4E86B28C3AFEE0 = { isa = PBXProject; attributes = { LastUpgradeCheck = 2640; }; buildConfigurationList = 862894B703A6DEDF96A9DD6C; compatibilityVersion = "Xcode 14.0"; developmentRegion = pt_BR; hasScannedForEncodings = 0; knownRegions = (pt_BR,en,Base,); mainGroup = B28B7AF69320201D1CF206EB; productRefGroup = FBDC4F23F93125BBEEAE800C; projectDirPath = ""; projectRoot = ""; targets = (0E8A3AD980EC179856012B7E,); };
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}
